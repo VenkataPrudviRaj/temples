@@ -1,0 +1,120 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7f9;
+  color: #333;
+  margin: 5%;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #4a148c;
+  color: #fff;
+  margin-bottom: 2%;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+#temple-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* 2 cards per row */
+  gap: 20px;
+  
+  padding: 20px;
+}
+.temple-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+  height: 80vh;
+}
+
+.temple-card:hover {
+  transform: scale(1.03);
+}
+
+.temple-card img {
+
+  width: 100%;  
+  height: 80%;        /* change to your preferred height */
+  object-fit: cover;    /* ensures the image doesn't look stretched */
+  border-radius: 15px;  /* round corners */
+  border: 2px solid #ccc; 
+}
+
+.temple-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.temple-info h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.temple-info button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #4a148c;
+  color: #fff;
+  transition: background 0.2s;
+}
+
+.temple-info button:hover {
+  background: #7b1fa2;
+}
+
+/* Modal overlay */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;        /* hidden by default */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal box */
+.modal-content {
+  background: #fff;
+  width: 80%;
+  max-height: 80%;      /* limits height */
+  overflow-y: auto;     /* enables vertical scroll */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Images inside modal */
+.modal-content img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+
+.close-btn {
+  position: absolute;
+  top: 15px; right: 20px;
+  font-size: 22px;
+  cursor: pointer;
+}
